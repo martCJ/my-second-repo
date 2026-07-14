@@ -12,6 +12,11 @@ Markdown Practice
 - How to teach biblical things and concepts to young learners?
 
 ## **Difficulties:**
+- How to teach biblical things and concepts to young learners?
+- I will have to plan how to teach students who have no English experience.
+- I will have to accomodate different levels within every class group
+
+## **Additional**
 - Try to make myself available as a resource outside of class time.
 - Establish class rules and regular patterns. Consistency creates comfort.
 - Should there be a points and rewards system? (like the robotics)
